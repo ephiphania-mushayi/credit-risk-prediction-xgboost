@@ -88,3 +88,25 @@ The notebook was developed in Google Colab and requires Kaggle authentication, a
 ## Academic Background
 
 Developed as a group project for the Machine Learning course in the Master of Science in Business Analytics and Artificial Intelligence program at The University of Texas at Dallas.
+## Model Visualizations
+
+### XGBoost Hyperparameter Optimization
+![XGBoost Grid Search](visualizations/xgboost_grid_search.png)
+
+### XGBoost Model Performance
+![Training vs Testing](visualizations/xgboost_train_vs_test.png)
+
+### Customer Credit Risk Ranking
+![Risk Ranking](visualizations/xgboost_risk_ranking.png)
+
+### Explainable AI with SHAP
+![SHAP Summary](visualizations/shap_summary.png)
+
+### Neural Network Optimization
+![Neural Network Grid Search](visualizations/neural_network_grid_search.png)
+
+### Neural Network Performance
+![Neural Network Performance](visualizations/neural_network_train_vs_test.png)
+
+### Neural Network Risk Ranking
+![Neural Network Risk Ranking](visualizations/neural_network_risk_ranking.png)
